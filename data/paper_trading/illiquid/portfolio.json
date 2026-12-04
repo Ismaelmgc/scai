@@ -22,7 +22,7 @@
       "ticker": "LFCR",
       "low_price": 6.3796,
       "entry_date": "2026-11-10",
-      "high_price": 6.47,
+      "high_price": 6.49,
       "entry_price": 6.3796,
       "entry_day_idx": 153,
       "stop_loss_price": 5.7416,
@@ -106,7 +106,7 @@
       "ticker": "RLGT",
       "low_price": 9.4642,
       "entry_date": "2026-11-27",
-      "high_price": 9.89,
+      "high_price": 10.04,
       "entry_price": 9.4642,
       "entry_day_idx": 164,
       "stop_loss_price": 7.9499,
@@ -611,8 +611,8 @@
       "exit_reason": "trailing_stop"
     }
   ],
-  "current_day_idx": 168,
-  "last_update": "2026-12-02",
+  "current_day_idx": 169,
+  "last_update": "2026-12-03",
   "pending_signals": [],
   "cooldown_until": {
     "BHR": 135,
