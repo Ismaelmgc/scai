@@ -106,7 +106,7 @@
       "ticker": "RLGT",
       "low_price": 9.4642,
       "entry_date": "2026-11-27",
-      "high_price": 10.04,
+      "high_price": 10.11,
       "entry_price": 9.4642,
       "entry_day_idx": 164,
       "stop_loss_price": 7.9499,
@@ -611,8 +611,8 @@
       "exit_reason": "trailing_stop"
     }
   ],
-  "current_day_idx": 169,
-  "last_update": "2026-12-03",
+  "current_day_idx": 170,
+  "last_update": "2026-12-04",
   "pending_signals": [],
   "cooldown_until": {
     "BHR": 135,
