@@ -1,8 +1,8 @@
 {
-  "last_train_date": "2026-12-01",
-  "train_count": 43,
+  "last_train_date": "2026-12-08",
+  "train_count": 44,
   "last_metrics": {
-    "n_train": 848933,
+    "n_train": 850555,
     "n_features": 28,
     "n_edgar_features": 2,
     "target": "fwd_ret_20d_sector_rel",
