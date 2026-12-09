@@ -1,6 +1,6 @@
 {
   "initial_capital": 1000.0,
-  "cash": 104.42949044588,
+  "cash": -0.0005089376199975959,
   "positions": [
     {
       "side": "LONG",
@@ -99,6 +99,20 @@
       "position_size_pct": 0.125,
       "trailing_stop_pct": 0.16,
       "holding_period_days": 20
+    },
+    {
+      "ticker": "SKIN",
+      "side": "LONG",
+      "shares": 7.6503,
+      "entry_price": 13.6504,
+      "entry_date": "2026-12-08",
+      "entry_day_idx": 171,
+      "trailing_stop_pct": 0.16,
+      "holding_period_days": 20,
+      "high_price": 14.29,
+      "low_price": 13.6504,
+      "stop_loss_price": 11.4664,
+      "position_size_pct": 0.125
     }
   ],
   "closed_trades": [
@@ -597,30 +611,22 @@
       "exit_reason": "trailing_stop"
     },
     {
-      "ticker": "EXFY",
       "side": "LONG",
       "shares": 85.0299,
-      "entry_price": 1.5423,
-      "entry_date": "2026-11-20",
-      "exit_price": 1.2282,
-      "exit_date": "2026-12-07",
-      "exit_reason": "trailing_stop",
+      "ticker": "EXFY",
       "pnl_pct": -0.2037,
       "pnl_usd": -26.71,
-      "days_held": 11
+      "days_held": 11,
+      "exit_date": "2026-12-07",
+      "entry_date": "2026-11-20",
+      "exit_price": 1.2282,
+      "entry_price": 1.5423,
+      "exit_reason": "trailing_stop"
     }
   ],
-  "current_day_idx": 171,
-  "last_update": "2026-12-07",
-  "pending_signals": [
-    {
-      "ticker": "SKIN",
-      "signal_date": "2026-12-07",
-      "position_size_pct": 0.125,
-      "trailing_stop_pct": 0.16,
-      "stop_loss_pct": 0.16
-    }
-  ],
+  "current_day_idx": 172,
+  "last_update": "2026-12-08",
+  "pending_signals": [],
   "cooldown_until": {
     "BHR": 135,
     "FPH": 138,
