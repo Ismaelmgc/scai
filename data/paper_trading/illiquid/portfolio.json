@@ -1,6 +1,6 @@
 {
   "initial_capital": 1000.0,
-  "cash": 241.37732639338003,
+  "cash": 262.14108507538003,
   "positions": [
     {
       "side": "LONG",
@@ -12,34 +12,6 @@
       "entry_price": 19.25,
       "entry_day_idx": 100,
       "stop_loss_price": 16.17,
-      "position_size_pct": 0.125,
-      "trailing_stop_pct": 0.16,
-      "holding_period_days": 20
-    },
-    {
-      "side": "LONG",
-      "shares": 15.3568,
-      "ticker": "MPAA",
-      "low_price": 7.5113,
-      "entry_date": "2026-11-11",
-      "high_price": 7.76,
-      "entry_price": 7.5113,
-      "entry_day_idx": 154,
-      "stop_loss_price": 6.3095,
-      "position_size_pct": 0.125,
-      "trailing_stop_pct": 0.16,
-      "holding_period_days": 20
-    },
-    {
-      "side": "LONG",
-      "shares": 16.3528,
-      "ticker": "ACOG",
-      "low_price": 8.5428,
-      "entry_date": "2026-11-13",
-      "high_price": 10.83,
-      "entry_price": 8.5428,
-      "entry_day_idx": 156,
-      "stop_loss_price": 7.1759,
       "position_size_pct": 0.125,
       "trailing_stop_pct": 0.16,
       "holding_period_days": 20
@@ -85,6 +57,34 @@
       "position_size_pct": 0.125,
       "trailing_stop_pct": 0.16,
       "holding_period_days": 20
+    },
+    {
+      "ticker": "DOUG",
+      "side": "LONG",
+      "shares": 85.8215,
+      "entry_price": 1.4622,
+      "entry_date": "2026-12-10",
+      "entry_day_idx": 173,
+      "trailing_stop_pct": 0.16,
+      "holding_period_days": 20,
+      "high_price": 1.4622,
+      "low_price": 1.4622,
+      "stop_loss_price": 1.2282,
+      "position_size_pct": 0.125
+    },
+    {
+      "ticker": "NRXS",
+      "side": "LONG",
+      "shares": 23.9578,
+      "entry_price": 4.8372,
+      "entry_date": "2026-12-10",
+      "entry_day_idx": 173,
+      "trailing_stop_pct": 0.16,
+      "holding_period_days": 20,
+      "high_price": 4.8372,
+      "low_price": 4.8372,
+      "stop_loss_price": 4.0633,
+      "position_size_pct": 0.125
     }
   ],
   "closed_trades": [
@@ -596,45 +596,71 @@
       "exit_reason": "trailing_stop"
     },
     {
-      "ticker": "LFCR",
       "side": "LONG",
       "shares": 21.4085,
-      "entry_price": 6.3796,
-      "entry_date": "2026-11-10",
-      "exit_price": 6.4703,
-      "exit_date": "2026-12-09",
-      "exit_reason": "expiry",
+      "ticker": "LFCR",
       "pnl_pct": 0.0142,
       "pnl_usd": 1.94,
+      "days_held": 20,
+      "exit_date": "2026-12-09",
+      "entry_date": "2026-11-10",
+      "exit_price": 6.4703,
+      "entry_price": 6.3796,
+      "exit_reason": "expiry"
+    },
+    {
+      "side": "LONG",
+      "shares": 6.1354,
+      "ticker": "MNSB",
+      "pnl_pct": -0.1643,
+      "pnl_usd": -20.22,
+      "days_held": 10,
+      "exit_date": "2026-12-09",
+      "entry_date": "2026-11-25",
+      "exit_price": 16.7648,
+      "entry_price": 20.06,
+      "exit_reason": "trailing_stop"
+    },
+    {
+      "ticker": "MPAA",
+      "side": "LONG",
+      "shares": 15.3568,
+      "entry_price": 7.5113,
+      "entry_date": "2026-11-11",
+      "exit_price": 7.4688,
+      "exit_date": "2026-12-10",
+      "exit_reason": "expiry",
+      "pnl_pct": -0.0057,
+      "pnl_usd": -0.65,
       "days_held": 20
     },
     {
-      "ticker": "MNSB",
+      "ticker": "ACOG",
       "side": "LONG",
-      "shares": 6.1354,
-      "entry_price": 20.06,
-      "entry_date": "2026-11-25",
-      "exit_price": 16.7648,
-      "exit_date": "2026-12-09",
+      "shares": 16.3528,
+      "entry_price": 8.5428,
+      "entry_date": "2026-11-13",
+      "exit_price": 9.0165,
+      "exit_date": "2026-12-10",
       "exit_reason": "trailing_stop",
-      "pnl_pct": -0.1643,
-      "pnl_usd": -20.22,
-      "days_held": 10
+      "pnl_pct": 0.0554,
+      "pnl_usd": 7.75,
+      "days_held": 18
     }
   ],
-  "current_day_idx": 173,
-  "last_update": "2026-12-09",
+  "current_day_idx": 174,
+  "last_update": "2026-12-10",
   "pending_signals": [
     {
-      "ticker": "DOUG",
-      "signal_date": "2026-12-09",
+      "ticker": "EGHT",
+      "signal_date": "2026-12-10",
       "position_size_pct": 0.125,
       "trailing_stop_pct": 0.16,
       "stop_loss_pct": 0.16
     },
     {
-      "ticker": "NRXS",
-      "signal_date": "2026-12-09",
+      "ticker": "POWW",
+      "signal_date": "2026-12-10",
       "position_size_pct": 0.125,
       "trailing_stop_pct": 0.16,
       "stop_loss_pct": 0.16
@@ -649,12 +675,13 @@
     "EXFY": 176,
     "HCAT": 168,
     "KULR": 111,
+    "MNSB": 178,
     "NRXS": 162,
     "ONEW": 119,
     "RBBN": 121,
     "THRY": 129,
     "VNCE": 165,
-    "MNSB": 178
+    "ACOG": 179
   },
   "max_positions": 8,
   "holding_period_days": 20,
