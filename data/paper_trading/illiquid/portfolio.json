@@ -1,6 +1,6 @@
 {
   "initial_capital": 1000.0,
-  "cash": 262.14108507538003,
+  "cash": 12.60220537738003,
   "positions": [
     {
       "side": "LONG",
@@ -59,31 +59,59 @@
       "holding_period_days": 20
     },
     {
-      "ticker": "DOUG",
       "side": "LONG",
       "shares": 85.8215,
-      "entry_price": 1.4622,
+      "ticker": "DOUG",
+      "low_price": 1.4622,
       "entry_date": "2026-12-10",
+      "high_price": 1.4622,
+      "entry_price": 1.4622,
       "entry_day_idx": 173,
+      "stop_loss_price": 1.2282,
+      "position_size_pct": 0.125,
+      "trailing_stop_pct": 0.16,
+      "holding_period_days": 20
+    },
+    {
+      "side": "LONG",
+      "shares": 23.9578,
+      "ticker": "NRXS",
+      "low_price": 4.8372,
+      "entry_date": "2026-12-10",
+      "high_price": 4.8372,
+      "entry_price": 4.8372,
+      "entry_day_idx": 173,
+      "stop_loss_price": 4.0633,
+      "position_size_pct": 0.125,
+      "trailing_stop_pct": 0.16,
+      "holding_period_days": 20
+    },
+    {
+      "ticker": "EGHT",
+      "side": "LONG",
+      "shares": 64.0179,
+      "entry_price": 1.9429,
+      "entry_date": "2026-12-11",
+      "entry_day_idx": 174,
       "trailing_stop_pct": 0.16,
       "holding_period_days": 20,
-      "high_price": 1.4622,
-      "low_price": 1.4622,
-      "stop_loss_price": 1.2282,
+      "high_price": 2.04,
+      "low_price": 1.9429,
+      "stop_loss_price": 1.632,
       "position_size_pct": 0.125
     },
     {
-      "ticker": "NRXS",
+      "ticker": "POWW",
       "side": "LONG",
-      "shares": 23.9578,
-      "entry_price": 4.8372,
-      "entry_date": "2026-12-10",
-      "entry_day_idx": 173,
+      "shares": 46.4574,
+      "entry_price": 2.694,
+      "entry_date": "2026-12-11",
+      "entry_day_idx": 174,
       "trailing_stop_pct": 0.16,
       "holding_period_days": 20,
-      "high_price": 4.8372,
-      "low_price": 4.8372,
-      "stop_loss_price": 4.0633,
+      "high_price": 2.83,
+      "low_price": 2.694,
+      "stop_loss_price": 2.263,
       "position_size_pct": 0.125
     }
   ],
@@ -622,54 +650,40 @@
       "exit_reason": "trailing_stop"
     },
     {
-      "ticker": "MPAA",
       "side": "LONG",
       "shares": 15.3568,
-      "entry_price": 7.5113,
-      "entry_date": "2026-11-11",
-      "exit_price": 7.4688,
-      "exit_date": "2026-12-10",
-      "exit_reason": "expiry",
+      "ticker": "MPAA",
       "pnl_pct": -0.0057,
       "pnl_usd": -0.65,
-      "days_held": 20
+      "days_held": 20,
+      "exit_date": "2026-12-10",
+      "entry_date": "2026-11-11",
+      "exit_price": 7.4688,
+      "entry_price": 7.5113,
+      "exit_reason": "expiry"
     },
     {
-      "ticker": "ACOG",
       "side": "LONG",
       "shares": 16.3528,
-      "entry_price": 8.5428,
-      "entry_date": "2026-11-13",
-      "exit_price": 9.0165,
-      "exit_date": "2026-12-10",
-      "exit_reason": "trailing_stop",
+      "ticker": "ACOG",
       "pnl_pct": 0.0554,
       "pnl_usd": 7.75,
-      "days_held": 18
+      "days_held": 18,
+      "exit_date": "2026-12-10",
+      "entry_date": "2026-11-13",
+      "exit_price": 9.0165,
+      "entry_price": 8.5428,
+      "exit_reason": "trailing_stop"
     }
   ],
-  "current_day_idx": 174,
-  "last_update": "2026-12-10",
-  "pending_signals": [
-    {
-      "ticker": "EGHT",
-      "signal_date": "2026-12-10",
-      "position_size_pct": 0.125,
-      "trailing_stop_pct": 0.16,
-      "stop_loss_pct": 0.16
-    },
-    {
-      "ticker": "POWW",
-      "signal_date": "2026-12-10",
-      "position_size_pct": 0.125,
-      "trailing_stop_pct": 0.16,
-      "stop_loss_pct": 0.16
-    }
-  ],
+  "current_day_idx": 175,
+  "last_update": "2026-12-11",
+  "pending_signals": [],
   "cooldown_until": {
     "BHR": 135,
     "FPH": 138,
     "ONL": 138,
+    "ACOG": 179,
     "CLAR": 169,
     "ENGN": 139,
     "EXFY": 176,
@@ -680,8 +694,7 @@
     "ONEW": 119,
     "RBBN": 121,
     "THRY": 129,
-    "VNCE": 165,
-    "ACOG": 179
+    "VNCE": 165
   },
   "max_positions": 8,
   "holding_period_days": 20,
