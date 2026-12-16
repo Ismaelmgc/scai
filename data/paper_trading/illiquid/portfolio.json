@@ -106,7 +106,7 @@
       "ticker": "POWW",
       "low_price": 2.694,
       "entry_date": "2026-12-11",
-      "high_price": 2.83,
+      "high_price": 2.95,
       "entry_price": 2.694,
       "entry_day_idx": 174,
       "stop_loss_price": 2.263,
@@ -676,8 +676,8 @@
       "exit_reason": "trailing_stop"
     }
   ],
-  "current_day_idx": 176,
-  "last_update": "2026-12-14",
+  "current_day_idx": 177,
+  "last_update": "2026-12-15",
   "pending_signals": [],
   "cooldown_until": {
     "BHR": 135,
