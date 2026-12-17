@@ -78,7 +78,7 @@
       "ticker": "NRXS",
       "low_price": 4.8372,
       "entry_date": "2026-12-10",
-      "high_price": 4.8372,
+      "high_price": 4.85,
       "entry_price": 4.8372,
       "entry_day_idx": 173,
       "stop_loss_price": 4.0633,
@@ -676,8 +676,8 @@
       "exit_reason": "trailing_stop"
     }
   ],
-  "current_day_idx": 177,
-  "last_update": "2026-12-15",
+  "current_day_idx": 178,
+  "last_update": "2026-12-16",
   "pending_signals": [],
   "cooldown_until": {
     "BHR": 135,
