@@ -1,6 +1,6 @@
 {
   "initial_capital": 1000.0,
-  "cash": 12.60220537738003,
+  "cash": 121.90860846388003,
   "positions": [
     {
       "side": "LONG",
@@ -78,24 +78,10 @@
       "ticker": "NRXS",
       "low_price": 4.8372,
       "entry_date": "2026-12-10",
-      "high_price": 5.02,
+      "high_price": 5.07,
       "entry_price": 4.8372,
       "entry_day_idx": 173,
       "stop_loss_price": 4.0633,
-      "position_size_pct": 0.125,
-      "trailing_stop_pct": 0.16,
-      "holding_period_days": 20
-    },
-    {
-      "side": "LONG",
-      "shares": 64.0179,
-      "ticker": "EGHT",
-      "low_price": 1.9429,
-      "entry_date": "2026-12-11",
-      "high_price": 2.04,
-      "entry_price": 1.9429,
-      "entry_day_idx": 174,
-      "stop_loss_price": 1.632,
       "position_size_pct": 0.125,
       "trailing_stop_pct": 0.16,
       "holding_period_days": 20
@@ -674,11 +660,32 @@
       "exit_price": 9.0165,
       "entry_price": 8.5428,
       "exit_reason": "trailing_stop"
+    },
+    {
+      "ticker": "EGHT",
+      "side": "LONG",
+      "shares": 64.0179,
+      "entry_price": 1.9429,
+      "entry_date": "2026-12-11",
+      "exit_price": 1.7074,
+      "exit_date": "2026-12-18",
+      "exit_reason": "trailing_stop",
+      "pnl_pct": -0.1212,
+      "pnl_usd": -15.07,
+      "days_held": 6
     }
   ],
-  "current_day_idx": 179,
-  "last_update": "2026-12-17",
-  "pending_signals": [],
+  "current_day_idx": 180,
+  "last_update": "2026-12-18",
+  "pending_signals": [
+    {
+      "ticker": "OGG",
+      "signal_date": "2026-12-18",
+      "position_size_pct": 0.125,
+      "trailing_stop_pct": 0.16,
+      "stop_loss_pct": 0.16
+    }
+  ],
   "cooldown_until": {
     "BHR": 135,
     "FPH": 138,
@@ -694,7 +701,8 @@
     "ONEW": 119,
     "RBBN": 121,
     "THRY": 129,
-    "VNCE": 165
+    "VNCE": 165,
+    "EGHT": 185
   },
   "max_positions": 8,
   "holding_period_days": 20,
