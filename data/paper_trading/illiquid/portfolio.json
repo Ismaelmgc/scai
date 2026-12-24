@@ -689,8 +689,8 @@
       "exit_reason": "trailing_stop"
     }
   ],
-  "current_day_idx": 182,
-  "last_update": "2026-12-22",
+  "current_day_idx": 183,
+  "last_update": "2026-12-23",
   "pending_signals": [],
   "cooldown_until": {
     "BHR": 135,
