@@ -87,32 +87,32 @@
       "holding_period_days": 20
     },
     {
-      "ticker": "CVGI",
       "side": "LONG",
       "shares": 45.1095,
-      "entry_price": 2.7341,
-      "entry_date": "2026-12-28",
-      "entry_day_idx": 184,
-      "trailing_stop_pct": 0.16,
-      "holding_period_days": 20,
-      "high_price": 2.78,
+      "ticker": "CVGI",
       "low_price": 2.7341,
+      "entry_date": "2026-12-28",
+      "high_price": 2.78,
+      "entry_price": 2.7341,
+      "entry_day_idx": 184,
       "stop_loss_price": 2.2966,
-      "position_size_pct": 0.125
+      "position_size_pct": 0.125,
+      "trailing_stop_pct": 0.16,
+      "holding_period_days": 20
     },
     {
-      "ticker": "BHR",
       "side": "LONG",
       "shares": 66.7067,
-      "entry_price": 1.8528,
-      "entry_date": "2026-12-28",
-      "entry_day_idx": 184,
-      "trailing_stop_pct": 0.16,
-      "holding_period_days": 20,
-      "high_price": 1.8528,
+      "ticker": "BHR",
       "low_price": 1.8528,
+      "entry_date": "2026-12-28",
+      "high_price": 1.8528,
+      "entry_price": 1.8528,
+      "entry_day_idx": 184,
       "stop_loss_price": 1.5563,
-      "position_size_pct": 0.125
+      "position_size_pct": 0.125,
+      "trailing_stop_pct": 0.16,
+      "holding_period_days": 20
     }
   ],
   "closed_trades": [
@@ -715,8 +715,8 @@
       "exit_reason": "expiry"
     }
   ],
-  "current_day_idx": 185,
-  "last_update": "2026-12-28",
+  "current_day_idx": 186,
+  "last_update": "2026-12-29",
   "pending_signals": [],
   "cooldown_until": {
     "BHR": 135,
