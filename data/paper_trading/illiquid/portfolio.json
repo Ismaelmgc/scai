@@ -715,8 +715,8 @@
       "exit_reason": "expiry"
     }
   ],
-  "current_day_idx": 187,
-  "last_update": "2026-12-30",
+  "current_day_idx": 188,
+  "last_update": "2026-12-31",
   "pending_signals": [],
   "cooldown_until": {
     "BHR": 135,
